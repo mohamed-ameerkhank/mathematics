@@ -301,7 +301,113 @@ Projection:
 = (3 / 1)i
 
 **Answer: 3i**
+## 10. Scalar Projection
 
+Scalar projection tells us **how much of one vector lies along the direction of another vector**.
+
+### Real-life example: Shadow on the ground
+
+Imagine a stick placed at an angle above the ground.
+
+- Vector A represents the stick.
+- Vector B represents the horizontal ground direction.
+- Scalar projection tells us the length of the stick's component along the ground.
+
+### Formula
+
+Scalar projection of A onto B:
+
+comp_B(A) = (A · B) / |B|
+
+### Example
+
+Given:
+
+A = 5i + 3j
+
+B = i
+
+Step 1: Calculate the dot product.
+
+A · B = (5 × 1) + (3 × 0)
+
+A · B = 5
+
+Step 2: Calculate the magnitude of B.
+
+|B| = 1
+
+Step 3: Apply the formula.
+
+Scalar projection = 5 / 1
+
+**Answer: 5 units**
+
+Meaning: The component of vector A along the horizontal direction is 5 units.
+
+---
+
+## 11. Vector Projection
+
+Vector projection gives us the **actual projected vector, including its direction**.
+
+### Real-life example: Shadow on the ground
+
+Using the same stick example:
+
+- Vector A represents the stick.
+- Vector B represents the horizontal ground direction.
+- Vector projection gives the actual vector representing the stick's component along the ground.
+
+### Formula
+
+Vector projection of A onto B:
+
+proj_B(A) = [(A · B) / |B|²] B
+
+### Example
+
+Given:
+
+A = 5i + 3j
+
+B = i
+
+Step 1: Calculate the dot product.
+
+A · B = 5
+
+Step 2: Calculate the magnitude squared of B.
+
+|B|² = 1
+
+Step 3: Apply the formula.
+
+proj_B(A) = (5 / 1)i
+
+**Answer: 5i**
+
+Meaning: The projected vector has a magnitude of 5 units and points in the positive X-direction.
+
+---
+
+## 12. Scalar Projection vs Vector Projection
+
+| Scalar Projection | Vector Projection |
+|---|---|
+| Tells how much of A lies along B | Gives the projected vector of A along B |
+| Produces a scalar (number) | Produces a vector |
+| Formula: (A · B) / |B| | Formula: [(A · B) / |B|²] B |
+| Example answer: 5 | Example answer: 5i |
+
+### Easy way to remember
+
+- Scalar projection = How much?
+- Vector projection = How much and in which direction?
+
+**Important:** Both projections use the dot product.
+
+---
 ---
 
 ## 12. Important Formula Revision
