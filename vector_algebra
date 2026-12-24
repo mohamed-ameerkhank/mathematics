@@ -1,0 +1,352 @@
+# 📘 Vector Algebra – Learning Notes
+
+## 1. Introduction to Vectors
+
+A vector is a quantity that has both magnitude and direction.
+
+A scalar has magnitude only.
+
+### Vector representation
+
+**2D Vector:**
+
+A = 3i + 4j
+
+- i represents the X-axis.
+- j represents the Y-axis.
+
+**3D Vector:**
+
+A = 3i + 4j + 5k
+
+- i represents the X-axis.
+- j represents the Y-axis.
+- k represents the Z-axis.
+
+---
+
+## 2. Magnitude of a Vector
+
+Magnitude represents the length of a vector.
+
+### Formula
+
+**2D:**
+
+|A| = √(x² + y²)
+
+**3D:**
+
+|A| = √(x² + y² + z²)
+
+### Example
+
+A = 3i + 4j
+
+|A| = √(3² + 4²)
+
+|A| = √(9 + 16)
+
+**Answer: |A| = 5**
+
+---
+
+## 3. Unit Vector
+
+A unit vector represents the direction of a vector and always has a magnitude of 1.
+
+### Formula
+
+Â = A / |A|
+
+### Example
+
+A = 3i + 4j
+
+Magnitude = 5
+
+Â = (3i + 4j) / 5
+
+**Answer: Â = 0.6i + 0.8j**
+
+Important:
+- A unit vector always has magnitude 1.
+- It retains the direction of the original vector.
+- Multiplying a unit vector by a desired distance gives a displacement vector in that direction.
+
+Example:
+
+5(0.6i + 0.8j) = 3i + 4j
+
+---
+
+## 4. Vector Addition
+
+Vector addition means adding corresponding components.
+
+### Formula
+
+A + B = (Ax + Bx)i + (Ay + By)j
+
+### Example
+
+A = 5i + 2j
+
+B = 3i + 4j
+
+A + B = (5 + 3)i + (2 + 4)j
+
+**Answer: A + B = 8i + 6j**
+
+---
+
+## 5. Vector Subtraction
+
+Vector subtraction means subtracting corresponding components.
+
+### Formula
+
+A - B = (Ax - Bx)i + (Ay - By)j
+
+### Example
+
+A = 8i + 6j
+
+B = 3i + 2j
+
+A - B = (8 - 3)i + (6 - 2)j
+
+**Answer: A - B = 5i + 4j**
+
+---
+
+## 6. Dot Product
+
+Memory hint: DOT = COS
+
+The dot product produces a scalar.
+
+### Formula
+
+A · B = |A||B|cosθ
+
+**Component method (2D):**
+
+A · B = AxBx + AyBy
+
+**Component method (3D):**
+
+A · B = AxBx + AyBy + AzBz
+
+### Example
+
+A = 3i + 4j
+
+B = 2i + 1j
+
+A · B = (3 × 2) + (4 × 1)
+
+A · B = 6 + 4
+
+**Answer: A · B = 10**
+
+### Important angle values
+
+| Angle | cos θ |
+|---|---:|
+| 0° | 1 |
+| 45° | 0.707 |
+| 90° | 0 |
+| 180° | -1 |
+
+---
+
+## 7. Cross Product
+
+Memory hint: CROSS = SIN
+
+The cross product produces a vector in 3D.
+
+### Formula
+
+|A × B| = |A||B|sinθ
+
+### Determinant method
+
+Example:
+
+A = 2i + 3j + 4k
+
+B = 5i + 6j + 7k
+
+Step 1: Write the determinant.
+
+A × B =
+
+| i   j   k |
+| 2   3   4 |
+| 5   6   7 |
+
+Step 2: Expand.
+
+= i(3 × 7 - 4 × 6)
+- j(2 × 7 - 4 × 5)
++ k(2 × 6 - 3 × 5)
+
+Step 3: Calculate.
+
+= i(21 - 24) - j(14 - 20) + k(12 - 15)
+
+= -3i + 6j - 3k
+
+**Answer: A × B = -3i + 6j - 3k**
+
+### Important angle values
+
+| Angle | sin θ |
+|---|---:|
+| 0° | 0 |
+| 45° | 0.707 |
+| 90° | 1 |
+| 180° | 0 |
+
+---
+
+## 8. Position Vector
+
+A position vector represents the location of a point relative to the origin.
+
+### Example
+
+Point A = (3, 4)
+
+Position vector:
+
+**OA = 3i + 4j**
+
+---
+
+## 9. Displacement Vector
+
+Displacement represents the change from an initial position to a final position.
+
+### Formula
+
+Displacement = Final Position - Initial Position
+
+### Example
+
+Initial position A = (2, 3)
+
+Final position B = (6, 8)
+
+D = B - A
+
+D = (6 - 2)i + (8 - 3)j
+
+**Answer: D = 4i + 5j**
+
+---
+
+## 10. Scalar Projection
+
+Scalar projection gives the signed scalar component of one vector along another vector.
+
+### Formula
+
+Scalar projection of A onto B:
+
+comp_B(A) = (A · B) / |B|
+
+### Example
+
+A = 3i + 4j
+
+B = i
+
+Dot product:
+
+A · B = (3 × 1) + (4 × 0) = 3
+
+Magnitude of B = 1
+
+Scalar projection = 3 / 1
+
+**Answer: 3**
+
+---
+
+## 11. Vector Projection
+
+Vector projection gives the projected vector along the direction of another vector.
+
+### Formula
+
+Projection of A onto B:
+
+proj_B(A) = [(A · B) / |B|²] B
+
+### Example
+
+A = 3i + 4j
+
+B = i
+
+A · B = 3
+
+|B|² = 1
+
+Projection:
+
+= (3 / 1)i
+
+**Answer: 3i**
+
+---
+
+## 12. Important Formula Revision
+
+| Topic | Formula / Method |
+|---|---|
+| Magnitude (2D) | √(x² + y²) |
+| Magnitude (3D) | √(x² + y² + z²) |
+| Unit Vector | A / |A| |
+| Addition | Add corresponding components |
+| Subtraction | Subtract corresponding components |
+| Dot Product | AxBx + AyBy + AzBz |
+| Cross Product | 3 × 3 determinant |
+| Position Vector | Position relative to origin |
+| Displacement | Final position - Initial position |
+| Scalar Projection | (A · B) / |B| |
+| Vector Projection | [(A · B) / |B|²] B |
+
+---
+
+## 13. Important Properties
+
+| Operation | Property |
+|---|---|
+| Vector Addition | A + B = B + A |
+| Vector Subtraction | A - B ≠ B - A (generally) |
+| Dot Product | A · B = B · A |
+| Cross Product | A × B = -(B × A) |
+| Dot Product | Produces a scalar |
+| Cross Product | Produces a vector |
+
+---
+
+## 14. Key Takeaways
+
+1. Magnitude tells us the length of a vector.
+2. A unit vector has a magnitude of 1.
+3. Vector addition and subtraction operate component by component.
+4. Dot product uses cosine and produces a scalar.
+5. Cross product uses sine and produces a vector.
+6. Position vector describes location relative to the origin.
+7. Displacement describes the change in position.
+8. Scalar projection gives a number.
+9. Vector projection gives a vector.
+
+---
+
+**End of Vector Algebra Notes**
