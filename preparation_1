@@ -1,0 +1,579 @@
+# 📘 Mathematics Learning Notes
+
+## Topics Covered
+
+1. Vector Algebra
+2. Determinants
+3. Gaussian Elimination
+4. Rank and Nullity
+
+---
+
+# 1. Vector Algebra
+
+## 1.1 Scalars and Vectors
+
+### Scalar
+
+A scalar is a quantity that has only magnitude (size), without direction.
+
+Examples:
+- Temperature
+- Mass
+- Time
+- Distance
+- Speed
+
+### Vector
+
+A vector is a quantity that has both magnitude and direction.
+
+Examples:
+- Displacement
+- Velocity
+- Acceleration
+- Force
+
+**Example:**
+
+- 10 metres = Scalar (distance)
+- 10 metres towards the east = Vector (displacement)
+
+## 1.2 Vector Representation
+
+A vector in two dimensions can be represented as:
+
+**A = xi + yj**
+
+Where:
+- x = Horizontal component
+- y = Vertical component
+- i = Unit vector along the X-axis
+- j = Unit vector along the Y-axis
+
+Example:
+
+A = 3i + 4j
+
+Here:
+- X component = 3
+- Y component = 4
+
+## 1.3 Magnitude of a Vector
+
+Magnitude represents the length or size of a vector.
+
+Formula:
+
+|A| = √(x² + y²)
+
+Example:
+
+A = 3i + 4j
+
+|A| = √(3² + 4²)
+
+|A| = √(9 + 16)
+
+|A| = √25
+
+**|A| = 5**
+
+Therefore, the magnitude of the vector is 5 units.
+
+## 1.4 Unit Vector
+
+A unit vector is a vector whose magnitude is exactly 1.
+
+It represents direction without changing the direction of the original vector.
+
+Formula:
+
+Unit Vector = A / |A|
+
+Example:
+
+A = 3i + 4j
+
+Magnitude = 5
+
+Unit Vector:
+
+Â = (3/5)i + (4/5)j
+
+**Â = 0.6i + 0.8j**
+
+Verification:
+
+|Â| = √(0.6² + 0.8²)
+
+= √(0.36 + 0.64)
+
+= √1
+
+= 1
+
+Therefore, it is a unit vector.
+
+## 1.5 Vector Addition
+
+Vectors can be added by adding their corresponding components.
+
+If:
+
+A = 2i + 3j
+
+B = 4i + 5j
+
+Then:
+
+A + B = (2 + 4)i + (3 + 5)j
+
+**A + B = 6i + 8j**
+
+## 1.6 Vector Subtraction
+
+Vectors can be subtracted by subtracting their corresponding components.
+
+If:
+
+A = 5i + 7j
+
+B = 2i + 3j
+
+Then:
+
+A - B = (5 - 2)i + (7 - 3)j
+
+**A - B = 3i + 4j**
+
+## 1.7 Dot Product (Scalar Product)
+
+The dot product is an operation that multiplies two vectors and produces a scalar.
+
+Formula:
+
+A · B = AxBx + AyBy
+
+Alternatively:
+
+A · B = |A| |B| cos θ
+
+Where:
+- A and B are vectors.
+- θ is the angle between them.
+
+Example:
+
+A = 2i + 3j
+
+B = 4i + 5j
+
+A · B = (2 × 4) + (3 × 5)
+
+= 8 + 15
+
+**A · B = 23**
+
+Important properties:
+
+- A · B = B · A
+- If A · B = 0, the vectors are perpendicular (for non-zero vectors).
+- A · A = |A|²
+
+## 1.8 Projection of a Vector
+
+Projection helps determine how much of one vector lies in the direction of another vector.
+
+### Scalar Projection
+
+Scalar projection gives the length of the projection.
+
+Formula:
+
+Scalar Projection of A onto B:
+
+= (A · B) / |B|
+
+### Vector Projection
+
+Vector projection gives the actual projected vector.
+
+Formula:
+
+Projection of A onto B:
+
+= [(A · B) / |B|²] B
+
+Example:
+
+A = 3i + 4j
+
+B = 1i + 0j
+
+A · B = (3 × 1) + (4 × 0)
+
+= 3
+
+|B| = 1
+
+Scalar projection = 3/1 = 3
+
+Vector projection:
+
+= (3/1²)(1i + 0j)
+
+= 3i
+
+Therefore:
+
+- Scalar projection = 3
+- Vector projection = 3i
+
+### Important Vector Formulas
+
+| Concept | Formula |
+|---|---|
+| Magnitude | √(x² + y²) |
+| Unit vector | A / \|A\| |
+| Vector addition | A + B |
+| Vector subtraction | A - B |
+| Dot product | AxBx + AyBy |
+| Dot product using angle | \|A\|\|B\|cos θ |
+| Scalar projection | (A · B) / \|B\| |
+| Vector projection | [(A · B) / \|B\|²]B |
+
+---
+
+# 2. Determinants
+
+## 2.1 What is a Determinant?
+
+A determinant is a single numerical value calculated from a square matrix.
+
+It helps us understand important properties of a matrix, particularly whether the matrix is invertible or singular.
+
+A determinant can only be calculated for a square matrix.
+
+Examples:
+- 2 × 2 matrix
+- 3 × 3 matrix
+
+## 2.2 Determinant of a 2 × 2 Matrix
+
+Consider:
+
+A =
+
+| a | b |
+|---|---|
+| c | d |
+
+Formula:
+
+**det(A) = ad - bc**
+
+Example:
+
+A =
+
+| 3 | 2 |
+|---|---|
+| 4 | 5 |
+
+det(A) = (3 × 5) - (2 × 4)
+
+= 15 - 8
+
+**det(A) = 7**
+
+## 2.3 Determinant of a 3 × 3 Matrix
+
+Consider:
+
+A =
+
+| a | b | c |
+|---|---|---|
+| d | e | f |
+| g | h | i |
+
+Formula:
+
+det(A) = a(ei - fh) - b(di - fg) + c(dh - eg)
+
+Example:
+
+A =
+
+| 1 | 2 | 3 |
+|---|---|---|
+| 0 | 1 | 4 |
+| 5 | 6 | 0 |
+
+det(A) = 1(1 × 0 - 4 × 6) - 2(0 × 0 - 4 × 5) + 3(0 × 6 - 1 × 5)
+
+= -24 + 40 - 15
+
+**det(A) = 1**
+
+## 2.4 Singular and Non-Singular Matrices
+
+### Non-Singular Matrix
+
+If the determinant is not zero:
+
+det(A) ≠ 0
+
+The matrix is non-singular and has an inverse.
+
+### Singular Matrix
+
+If the determinant is zero:
+
+det(A) = 0
+
+The matrix is singular and does not have an inverse.
+
+### Important Properties
+
+1. det(A) = 0 means the matrix is singular.
+2. det(A) ≠ 0 means the matrix is invertible.
+3. Interchanging two rows changes the sign of the determinant.
+4. If two rows are identical, the determinant is zero.
+5. Multiplying a row by a scalar multiplies the determinant by that scalar.
+
+---
+
+# 3. Gaussian Elimination
+
+## 3.1 What is Gaussian Elimination?
+
+Gaussian Elimination is a mathematical method used to solve systems of linear equations.
+
+It works by converting a matrix into Row Echelon Form (REF) using elementary row operations.
+
+The main objective is to eliminate variables systematically and make the equations easier to solve.
+
+## 3.2 Example
+
+Consider the following system:
+
+x + y = 5
+
+2x + 3y = 12
+
+First, convert the equations into an augmented matrix.
+
+| 1 | 1 | 5 |
+|---|---|---|
+| 2 | 3 | 12 |
+
+The last column represents the constants.
+
+### Step 1: Eliminate the first variable from Row 2.
+
+Apply:
+
+R2 → R2 - 2R1
+
+The matrix becomes:
+
+| 1 | 1 | 5 |
+|---|---|---|
+| 0 | 1 | 2 |
+
+### Step 2: Back Substitution
+
+From Row 2:
+
+y = 2
+
+From Row 1:
+
+x + y = 5
+
+x + 2 = 5
+
+x = 3
+
+### Final Answer
+
+x = 3
+
+y = 2
+
+Therefore, the solution is:
+
+**(x, y) = (3, 2)**
+
+## 3.3 Elementary Row Operations
+
+There are three elementary row operations.
+
+1. Row Swapping:
+   - Interchange two rows.
+   - R1 ↔ R2
+
+2. Row Multiplication:
+   - Multiply a row by a non-zero constant.
+   - R1 → 2R1
+
+3. Row Addition/Subtraction:
+   - Add or subtract a multiple of one row from another.
+   - R2 → R2 - 2R1
+
+These operations help simplify matrices without changing the solution set of the corresponding system of equations.
+
+## 3.4 Row Echelon Form (REF)
+
+A matrix is in Row Echelon Form when:
+
+1. All zero rows are at the bottom.
+2. The first non-zero entry (pivot) in each successive row moves to the right.
+3. All entries below each pivot are zero.
+
+## 3.5 Reduced Row Echelon Form (RREF)
+
+A matrix is in Reduced Row Echelon Form when:
+
+1. It satisfies all REF conditions.
+2. Every pivot is equal to 1.
+3. Every pivot is the only non-zero entry in its column.
+
+### REF vs RREF
+
+| REF | RREF |
+|---|---|
+| Pivots do not have to be 1 | Every pivot is 1 |
+| Entries below pivots are zero | Entries above and below pivots are zero |
+| Requires back substitution | Solutions can be read directly |
+
+---
+
+# 4. Rank and Nullity
+
+## 4.1 What is Matrix Rank?
+
+The rank of a matrix represents the number of linearly independent rows or columns.
+
+In simple terms, it tells us how many independent pieces of information are present in a matrix.
+
+Rank is commonly calculated using Gaussian Elimination.
+
+**Important:**
+
+The number of pivots in a matrix after Gaussian Elimination gives its rank.
+
+Example:
+
+A =
+
+| 1 | 2 | 3 |
+|---|---|---|
+| 2 | 4 | 6 |
+| 3 | 6 | 9 |
+
+Notice:
+
+- Row 2 = 2 × Row 1
+- Row 3 = 3 × Row 1
+
+Only one row is independent.
+
+Therefore:
+
+**Rank = 1**
+
+## 4.2 What is Nullity?
+
+Nullity represents the number of free variables in a homogeneous system of linear equations.
+
+It tells us the number of independent directions in the solution space of Ax = 0.
+
+Formula:
+
+**Nullity = Number of Columns - Rank**
+
+## 4.3 Example: Calculate Rank and Nullity
+
+Consider:
+
+A =
+
+| 1 | 2 | 3 |
+|---|---|---|
+| 2 | 4 | 6 |
+| 3 | 6 | 9 |
+
+Number of columns = 3
+
+Only one independent row exists.
+
+Rank = 1
+
+Using the formula:
+
+Nullity = Number of Columns - Rank
+
+Nullity = 3 - 1
+
+**Nullity = 2**
+
+Therefore:
+
+- Rank = 1
+- Nullity = 2
+
+## 4.4 Rank-Nullity Theorem
+
+The Rank-Nullity Theorem states:
+
+**Rank(A) + Nullity(A) = Number of Columns**
+
+For a matrix with n columns:
+
+rank(A) + nullity(A) = n
+
+Example:
+
+If a matrix has 5 columns and rank 3:
+
+Nullity = 5 - 3
+
+Nullity = 2
+
+Verification:
+
+3 + 2 = 5
+
+## 4.5 Important Terms
+
+| Term | Meaning |
+|---|---|
+| Rank | Number of independent rows or columns |
+| Nullity | Number of free variables in Ax = 0 |
+| Pivot | Leading non-zero entry in a row |
+| Free Variable | Variable without a pivot |
+| Linear Independence | No vector can be expressed as a linear combination of the others |
+| Linear Dependence | At least one vector can be expressed as a combination of the others |
+
+---
+
+# 5. Important Formula Revision
+
+| Topic | Formula |
+|---|---|
+| Vector Magnitude | √(x² + y²) |
+| Unit Vector | A / \|A\| |
+| Dot Product | AxBx + AyBy |
+| Dot Product | \|A\|\|B\|cos θ |
+| Scalar Projection | (A · B) / \|B\| |
+| Vector Projection | [(A · B) / \|B\|²]B |
+| 2 × 2 Determinant | ad - bc |
+| 3 × 3 Determinant | a(ei - fh) - b(di - fg) + c(dh - eg) |
+| Rank | Number of pivots |
+| Nullity | Number of columns - Rank |
+| Rank-Nullity Theorem | Rank + Nullity = Number of Columns |
+
+---
